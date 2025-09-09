@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Create Account</title>
+</head>
+<body>
+<h2>Create Account</h2>
+<form th:action="@{/ui/accounts}" th:object="${account}" method="post">
+    <label>Account Number:</label>
+    <input type="text" th:field="*{accountNumber}" /><br/><br/>
+
+    <label>Account Type:</label>
+    <input type="text" th:field="*{accountType}" /><br/><br/>
+
+    <label>Balance:</label>
+    <input type="number" th:field="*{balance}" step="0.01" /><br/><br/>
+
+    <button type="submit">Save</button>
+</form>
+</body>
+</html>

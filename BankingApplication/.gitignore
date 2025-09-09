@@ -1,0 +1,24 @@
+# Ignore build outputs
+target/
+bin/
+
+# Ignore IDE-specific files
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# Ignore OS junk
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
+
+# Ignore H2 Database files
+*.mv.db
+*.trace.db
+
+# Ignore Maven wrapper JARs (optional)
+.mvn/wrapper/maven-wrapper.jar
